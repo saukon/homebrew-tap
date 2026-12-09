@@ -1,26 +1,26 @@
 class Lingva < Formula
   desc "Standalone CLI for the Lingva localization platform"
   homepage "https://lingva.dev"
-  version "0.1.6"
+  version "0.1.9"
   license :cannot_represent
 
   on_macos do
     if Hardware::CPU.arm?
-      url "https://unpkg.com/@lingva/cli@0.1.6/assets/lingva-aarch64-apple-darwin.tar.gz"
-      sha256 "bdddb60fb8fa7ca7e966bc7ed008003335e7895537154afc53bc6963da9cbf5f"
+      url "https://unpkg.com/@lingva/cli@0.1.9/assets/lingva-aarch64-apple-darwin.tar.gz"
+      sha256 "ef24bb5da3cbd2b2df70b517115041c35669724b2605cfa8a4821229881e6980"
     else
-      url "https://unpkg.com/@lingva/cli@0.1.6/assets/lingva-x86_64-apple-darwin.tar.gz"
-      sha256 "3ae8c424c800893a3b75e54abfcf745b193ac8259dca623d7c03b623422b8b92"
+      url "https://unpkg.com/@lingva/cli@0.1.9/assets/lingva-x86_64-apple-darwin.tar.gz"
+      sha256 "8469602e6eb136549076018fb977a8759517809b1c22f9985b6a77c123473a9f"
     end
   end
 
   on_linux do
     if Hardware::CPU.arm?
-      url "https://unpkg.com/@lingva/cli@0.1.6/assets/lingva-aarch64-unknown-linux-gnu.tar.gz"
-      sha256 "d507a4bb2484988250843812269461cc8cda53bf8bc798d10a0db7daf7d07b09"
+      url "https://unpkg.com/@lingva/cli@0.1.9/assets/lingva-aarch64-unknown-linux-gnu.tar.gz"
+      sha256 "1811e396943aaf87f4914dfb41c012510e027ef32865acafa0db4f51e6c85bc2"
     else
-      url "https://unpkg.com/@lingva/cli@0.1.6/assets/lingva-x86_64-unknown-linux-musl.tar.gz"
-      sha256 "8ce8728f422665dd5aca79379ebcf0a8ed31a15184cdf6453fc8c98165a0bfbc"
+      url "https://unpkg.com/@lingva/cli@0.1.9/assets/lingva-x86_64-unknown-linux-musl.tar.gz"
+      sha256 "1ea465c723d3effc32eaebddf758bc97119d58ec6e447f6f805c4f89b9214dfa"
     end
   end
 
